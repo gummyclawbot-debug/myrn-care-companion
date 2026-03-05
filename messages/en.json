@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "title": "Maryland RN Care Companion | MY RN Care Companion",
+    "description": "Maryland Registered Nurse accompaniment service for hospital visits, bilingual communication support, medication instructions, post-op care and transportation for Chinese families and seniors."
+  },
+  "brand": {
+    "name": "MY RN Care Companion",
+    "enName": "MY RN Care Companion",
+    "tagline": "Compassionate RN Care, By Your Side Every Step"
+  },
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "services": "Services",
+    "areas": "Coverage",
+    "contact": "Contact",
+    "book": "Book Now"
+  },
+  "hero": {
+    "title": "No one to accompany you to the hospital? I'm here, no need to fear.",
+    "titleEn": "Professional RN support for every appointment.",
+    "subtitle": "RN-led accompaniment, communication support and safe post-visit care for your family.",
+    "ctaWechat": "Book via WeChat",
+    "ctaDetails": "Explore Services"
+  },
+  "pain": {
+    "title": "You shouldn't face this alone",
+    "ending": "Let me be by your side.",
+    "items": [
+      "Medical English is hard to follow",
+      "Too many instructions to remember",
+      "Unsure how to take medications",
+      "No one to drive you there and back",
+      "Family is busy or far away",
+      "Feeling alone in a stressful visit"
+    ]
+  },
+  "about": {
+    "title": "About Me",
+    "bio": "I am a U.S. Registered Nurse (RN) with years of clinical experience in rehab, neurology and post-operative recovery. I currently work in a frontline Maryland hospital and understand the U.S. healthcare workflow. I’m not just a translator—I’m your professional and reliable care companion."
+  },
+  "services": {
+    "title": "Professional Services",
+    "items": [
+      {
+        "title": "Bilingual communication support",
+        "desc": "Accurate Chinese-English communication with clinicians and staff."
+      },
+      {
+        "title": "Instruction note-taking",
+        "desc": "Clear records of doctor instructions so nothing gets missed."
+      },
+      {
+        "title": "Visit/day-of-surgery accompaniment",
+        "desc": "From check-in to discharge, you are not alone."
+      },
+      {
+        "title": "Post-op support guidance",
+        "desc": "Safe recovery reminders and follow-up coordination."
+      },
+      {
+        "title": "Transportation coordination",
+        "desc": "Pickup/drop-off can be arranged based on distance and schedule."
+      }
+    ]
+  },
+  "areas": {
+    "title": "Service Coverage",
+    "md": "All Maryland areas (Columbia / Ellicott City, etc.)",
+    "dcva": "DC / VA available upon request"
+  },
+  "contact": {
+    "title": "Book now for peace of mind",
+    "subtitle": "Advance booking supported | Cash / Zelle",
+    "fields": {
+      "name": "Name",
+      "phone": "Phone",
+      "wechat": "WeChat ID",
+      "date": "Preferred date/time",
+      "notes": "Care needs"
+    },
+    "submit": "Submit",
+    "sending": "Sending...",
+    "success": "Your request has been sent. We will contact you soon.",
+    "error": "Failed to send. Please try again or contact via WeChat.",
+    "qrHint": "Scan to contact via WeChat",
+    "emailNote": "Form destination: myrncare@example.com (placeholder)"
+  },
+  "footer": {
+    "copyright": "© 2026 MY RN Care Companion",
+    "privacy": "Privacy Policy"
+  }
+}

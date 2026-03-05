@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "title": "马里兰专业注册护士陪诊 | MY RN Care Companion",
+    "description": "沐沐阳RN陪诊（MY RN Care Companion）：马里兰注册护士提供医院陪诊、医患沟通翻译、医嘱记录、术后照护与接送服务，专为华人长者和家属打造。"
+  },
+  "brand": {
+    "name": "沐沐阳RN陪诊",
+    "enName": "MY RN Care Companion",
+    "tagline": "Compassionate RN Care, By Your Side Every Step"
+  },
+  "nav": {
+    "home": "首页",
+    "about": "关于我",
+    "services": "服务项目",
+    "areas": "服务区域",
+    "contact": "联系我们",
+    "book": "立即预约"
+  },
+  "hero": {
+    "title": "没人陪去医院？有我在，不用怕。",
+    "titleEn": "No one to accompany you to the hospital? I'm here, no need to fear.",
+    "subtitle": "注册护士专业陪诊、接送与医嘱沟通，给你和家人真正安心。",
+    "ctaWechat": "微信预约",
+    "ctaDetails": "了解服务详情"
+  },
+  "pain": {
+    "title": "你不该一个人面对这些",
+    "ending": "让我来陪你。",
+    "items": [
+      "医生英文听不懂、术语太复杂",
+      "医嘱太多，回家记不清",
+      "拿药后不知怎么吃、没人问",
+      "没人送去医院、没人接回家",
+      "子女太忙、家人不在身边",
+      "没有朋友陪，孤零零面对"
+    ]
+  },
+  "about": {
+    "title": "关于我",
+    "bio": "我是美国注册护士 (RN)，拥有多年临床护理经验：在康复中心、神经内科、术后恢复室等科室工作过，目前在马里兰一线医院任职，熟悉整个就医流程和美国医疗体系。我不是翻译，而是你值得信赖的专业陪伴者。"
+  },
+  "services": {
+    "title": "专业服务内容",
+    "items": [
+      {
+        "title": "医生沟通全程翻译",
+        "desc": "中英双语沟通，帮助你把症状、问题和担忧准确传达。"
+      },
+      {
+        "title": "医嘱重点记录",
+        "desc": "现场整理重点，回家后也知道每一步怎么做。"
+      },
+      {
+        "title": "门诊/手术日全程陪护",
+        "desc": "从入院到离院全程陪伴，减少慌乱和遗漏。"
+      },
+      {
+        "title": "术后送返与照护建议",
+        "desc": "根据恢复情况给予安全建议，并协助沟通复诊安排。"
+      },
+      {
+        "title": "接送服务协调",
+        "desc": "可根据距离和时间安排接送，减少家属奔波。"
+      }
+    ]
+  },
+  "areas": {
+    "title": "服务覆盖",
+    "md": "马里兰全区（Columbia / Ellicott City 等）",
+    "dcva": "DC / VA 可协商"
+  },
+  "contact": {
+    "title": "立即预约，安心看病",
+    "subtitle": "支持提前预约｜现金 / Zelle",
+    "fields": {
+      "name": "姓名",
+      "phone": "电话",
+      "wechat": "微信号",
+      "date": "预约日期/时间",
+      "notes": "需求描述"
+    },
+    "submit": "提交预约",
+    "sending": "发送中...",
+    "success": "预约信息已发送，我们会尽快联系你。",
+    "error": "发送失败，请稍后再试或直接微信联系。",
+    "qrHint": "扫码微信联系我",
+    "emailNote": "表单将发送到：myrncare@example.com（后续可替换）"
+  },
+  "footer": {
+    "copyright": "© 2026 MY RN Care Companion",
+    "privacy": "隐私政策"
+  }
+}
